@@ -1,6 +1,6 @@
 # DiskCloner
 
-A small, free Windows tool that clones one disk to another while Windows is running — including to a **smaller** disk, as long as the data fits. It is a single `.exe` with no installer and no dependencies beyond what ships with Windows.
+A small, free Windows tool that clones one disk to another while Windows is running — including to a **smaller** disk, as long as the data fits. It is a single `.exe` with no installer and no dependencies beyond what ships with Windows. I.E. clone and replace my existing C: drive to a new larger drive or vice versa.
 
 > **Use at your own risk.** This program erases the destination disk and writes partition tables and boot configuration. It comes with **no warranty, no guarantee and no support**, and the authors accept **no responsibility** if it does not work as expected, damages your computer, or loses your data. **Always back up anything you care about before using it.** See [Disclaimer](#disclaimer).
 
